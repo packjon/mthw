@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="vi" class="is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minh Thư</title>
+  <meta name="description" content="Góc nhỏ cất giữ sáu tấm ảnh của Minh Thư giữa trời mây.">
+  <meta name="theme-color" content="#e9e3ff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Mali:ital,wght@0,400;0,500;0,600;1,500&family=Quicksand:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+
+  <!-- Sparkles, hearts and soft light over everything -->
+  <canvas class="fx" aria-hidden="true"></canvas>
+  <div class="leak" aria-hidden="true"></div>
+
+  <!-- Loader, then a bank of cloud that wipes between scenes -->
+  <div class="veil" aria-hidden="true">
+    <div class="loader"><i class="ld-heart"></i><span class="ld-text">Đợi xíu nha</span></div>
+  </div>
+  <div class="wipe" aria-hidden="true"><div class="wipe-top"></div><div class="wipe-mid"></div><div class="wipe-bot"></div></div>
+
+  <header class="top">
+    <a class="brand" href="#open" data-go="#open" aria-label="Minh Thư, về đầu trang">Minh Thư</a>
+  </header>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- ===== Opening: the name, six photos orbiting it ===== -->
+      <section class="act open" id="open" data-pal="dawn" data-bg="#e9e3ff">
+        <div class="sc">
+        <div class="clouds" aria-hidden="true">
+          <i class="cl" style="--x:-6%;--y:72%;--s:1.3;--d:0"></i>
+          <i class="cl" style="--x:70%;--y:78%;--s:1.6;--d:1"></i>
+          <i class="cl" style="--x:30%;--y:86%;--s:1;--d:2"></i>
+          <i class="cl" style="--x:82%;--y:12%;--s:.8;--d:1.5"></i>
+          <i class="cl" style="--x:4%;--y:14%;--s:.7;--d:.6"></i>
+        </div>
+        <div class="o-stage">
+          <figure class="o-ph"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt="Thư mặc áo dài đỏ thêu hoa vàng trắng"></figure>
+          <figure class="o-ph"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt="Thư quàng khăn trắng giữa đêm tuyết rơi"></figure>
+          <figure class="o-ph"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt="Thư mặc áo dài hồng nhạt ôm bó lan"></figure>
+          <figure class="o-ph"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt="Thư mặc đồng phục nháy mắt giơ chữ V trên lớp"></figure>
+          <figure class="o-ph"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt="Thư đeo kính, chụp với filter tai mèo hồng"></figure>
+          <figure class="o-ph"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt="Thư mặc áo đỏ trễ vai ngồi ở bàn học"></figure>
+
+          <h1 class="o-title" aria-label="Góc nhỏ của Minh Thư">
+            <span class="o-pre" aria-hidden="true">góc nhỏ của</span>
+            <span class="o-name" aria-hidden="true">Minh Thư</span>
+          </h1>
+        </div>
+        <p class="o-cue">Kéo xuống từ từ nha</p>
+        </div>
+      </section>
+
+      <!-- ===== Scene 1: a round room, the photos on its walls ===== -->
+      <section class="act ov room" id="room" data-pal="lilac" data-bg="#efe9ff">
+        <div class="sc">
+        <div class="r-view">
+          <div class="r-cyl">
+            <figure class="r-panel"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt="Áo dài đỏ thêu hoa vàng trắng"><i class="r-sheen"></i></figure>
+            <figure class="r-panel"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt="Đêm tuyết, khăn len trắng, áo khoác lót lông"><i class="r-sheen"></i></figure>
+            <figure class="r-panel"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt="Áo hồng nhạt, cài hoa, ôm bó lan"><i class="r-sheen"></i></figure>
+            <figure class="r-panel"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt="Đồng phục trắng, nháy mắt giơ chữ V trước bảng"><i class="r-sheen"></i></figure>
+            <figure class="r-panel"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt="Filter tai mèo hồng, áo len kem, kính tròn"><i class="r-sheen"></i></figure>
+            <figure class="r-panel"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt="Áo đỏ trễ vai, đeo kính, ngồi ở bàn học"><i class="r-sheen"></i></figure>
+          </div>
+        </div>
+        <p class="sub" aria-live="polite"><span class="sub-line"></span></p>
+        </div>
+      </section>
+
+      <!-- ===== Scene 2: a diary that runs sideways, one page per photo ===== -->
+      <section class="act ov diary" id="diary" data-pal="dawn" data-bg="#fff1e6">
+        <div class="sc">
+        <div class="d-track">
+          <div class="d-intro">
+            <h2 class="d-big"><span class="db">Ngồi xem lại</span><span class="db">từng tấm một</span></h2>
+            <p class="d-hand">Kéo xuống tiếp nha, ảnh sẽ chạy sang ngang.</p>
+          </div>
+          <article class="d-page" style="--tilt:-3deg">
+            <i class="dood dood-star" data-depth="0.6" style="--x:8%;--y:14%;--s:34px" aria-hidden="true"></i><i class="dood dood-flower d-mhide" data-depth="1" style="--x:88%;--y:70%;--s:40px" aria-hidden="true"></i><i class="dood dood-heart d-mhide" data-depth="0.3" style="--x:52%;--y:88%;--s:26px" aria-hidden="true"></i>
+            <figure class="d-ph"><i class="d-tape" aria-hidden="true"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt="Thư mặc áo dài đỏ thêu hoa vàng trắng, đứng cạnh cửa sổ và tủ gỗ"></figure>
+            <div class="d-text">
+              <span class="d-no" aria-hidden="true">01</span>
+              <h3 class="d-title">Áo dài đỏ</h3>
+              <p class="d-body">Tà áo dài đỏ thêu hoa vàng trắng làm Thư trông dịu đi hẳn. Tóc ngang vai buông nhẹ, đôi mắt nhìn thẳng mà môi chỉ khẽ mỉm như còn chút ngại ngùng. Chẳng cần tạo dáng cầu kỳ. Chỉ đứng yên thế thôi mà nhìn mãi không chán.</p>
+            </div>
+          </article>
+          <article class="d-page" style="--tilt:2.5deg">
+            <i class="dood dood-snow" data-depth="0.8" style="--x:6%;--y:20%;--s:38px" aria-hidden="true"></i><i class="dood dood-snow" data-depth="0.4" style="--x:90%;--y:12%;--s:28px" aria-hidden="true"></i><i class="dood dood-snow d-mhide" data-depth="1" style="--x:80%;--y:80%;--s:44px" aria-hidden="true"></i><i class="dood dood-snow" data-depth="0.2" style="--x:40%;--y:6%;--s:22px" aria-hidden="true"></i>
+            <figure class="d-ph"><i class="d-tape" aria-hidden="true"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt="Thư kéo khăn trắng sát cằm giữa đêm tuyết rơi, tuyết bám đầy trên tóc"></figure>
+            <div class="d-text">
+              <span class="d-no" aria-hidden="true">02</span>
+              <h3 class="d-title">Đêm tuyết</h3>
+              <p class="d-body">Tuyết rơi dày, đậu trắng cả một bên tóc. Giữa đêm lạnh chỉ có ánh đèn đường hắt xuống lối đi, Thư kéo chiếc khăn len trắng lên sát cằm, hai tay giữ chặt cổ áo. Mắt nheo tít lại vì gió buốt. Vậy mà môi vẫn cười, nhìn vào thấy cả đêm tuyết ấm hẳn đi.</p>
+            </div>
+          </article>
+          <article class="d-page" style="--tilt:-2deg">
+            <i class="dood dood-flower d-mhide" data-depth="1" style="--x:10%;--y:76%;--s:44px" aria-hidden="true"></i><i class="dood dood-heart" data-depth="0.5" style="--x:86%;--y:16%;--s:30px" aria-hidden="true"></i><i class="dood dood-flower" data-depth="0.3" style="--x:60%;--y:8%;--s:26px" aria-hidden="true"></i>
+            <figure class="d-ph"><i class="d-tape" aria-hidden="true"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt="Thư cài hoa hồng nhụy vàng bên tai, mặc áo dài hồng nhạt ôm bó lan hồ điệp"></figure>
+            <div class="d-text">
+              <span class="d-no" aria-hidden="true">03</span>
+              <h3 class="d-title">Bó lan</h3>
+              <p class="d-body">Cả góc phòng ấm lên dưới ánh đèn hồng nhè nhẹ. Từ chiếc áo ren hồng nhạt, bông hoa cài bên tai cho tới bó lan hồ điệp trước ngực, sắc nào cũng dịu mắt. Thư hơi nghiêng đầu khẽ cười. Nhìn tấm này lâu tự dưng thấy buổi tối cũng chậm lại một nhịp.</p>
+            </div>
+          </article>
+          <article class="d-page" style="--tilt:3deg">
+            <i class="dood dood-star" data-depth="0.7" style="--x:88%;--y:20%;--s:36px" aria-hidden="true"></i><i class="dood dood-star d-mhide" data-depth="0.3" style="--x:8%;--y:84%;--s:24px" aria-hidden="true"></i><i class="dood dood-heart d-mhide" data-depth="1" style="--x:50%;--y:90%;--s:28px" aria-hidden="true"></i>
+            <figure class="d-ph"><i class="d-tape" aria-hidden="true"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt="Thư đeo kính tròn, mặc áo polo đồng phục, nháy một mắt và giơ chữ V trước bảng xanh"></figure>
+            <div class="d-text">
+              <span class="d-no" aria-hidden="true">04</span>
+              <h3 class="d-title">Trên lớp</h3>
+              <p class="d-body">Bảng xanh sau lưng, áo đồng phục trắng ngay ngắn. Vậy mà vừa quay sang ống kính, Thư đã tinh nghịch nháy một mắt, chu môi giơ chữ V sát má. Đôi mắt sau cặp kính tròn lém lỉnh hẳn lên. Cứ như bao nhiêu vui vẻ của buổi học hôm ấy đều gói hết vào tấm ảnh này.</p>
+            </div>
+          </article>
+          <article class="d-page" style="--tilt:-2.5deg">
+            <i class="dood dood-heart" data-depth="0.6" style="--x:8%;--y:12%;--s:34px" aria-hidden="true"></i><i class="dood dood-star d-mhide" data-depth="1" style="--x:86%;--y:78%;--s:40px" aria-hidden="true"></i><i class="dood dood-heart" data-depth="0.3" style="--x:70%;--y:6%;--s:22px" aria-hidden="true"></i>
+            <figure class="d-ph"><i class="d-tape" aria-hidden="true"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt="Thư đeo kính tròn, mặc áo len kem hình ngôi sao đen, chụp với filter tai mèo hồng ở hành lang"></figure>
+            <div class="d-text">
+              <span class="d-no" aria-hidden="true">05</span>
+              <h3 class="d-title">Tai mèo</h3>
+              <p class="d-body">Chỉ một góc hành lang thôi. Trên mái tóc xoăn nhẹ là đôi tai mèo hồng cùng mấy nét cam vẽ tay tinh nghịch. Thư mặc áo len màu kem, đeo kính tròn rồi đưa nhẹ một tay lên ngang mặt. Không cần khung cảnh cầu kỳ, nét hồn nhiên ấy nhìn vào đã thấy vui.</p>
+            </div>
+          </article>
+          <article class="d-page" style="--tilt:2deg">
+            <i class="dood dood-star" data-depth="0.5" style="--x:10%;--y:18%;--s:30px" aria-hidden="true"></i><i class="dood dood-heart d-mhide" data-depth="1" style="--x:88%;--y:84%;--s:38px" aria-hidden="true"></i><i class="dood dood-flower" data-depth="0.3" style="--x:80%;--y:10%;--s:28px" aria-hidden="true"></i>
+            <figure class="d-ph"><i class="d-tape" aria-hidden="true"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt="Thư đeo kính tròn, mặc áo đỏ trễ vai, chống tay lên đầu ngồi trước tờ giấy xanh ở bàn học"></figure>
+            <div class="d-text">
+              <span class="d-no" aria-hidden="true">06</span>
+              <h3 class="d-title">Bàn học</h3>
+              <p class="d-body">Bàn học còn tờ giấy xanh đang làm dở. Trong chiếc áo đỏ trễ vai, Thư chống nhẹ tay vén tóc rồi ngước nhìn qua ống kính, ánh mắt tươi tắn như vừa bất chợt quay sang. Trên tóc điểm thêm hình dán con cua tím nhỏ xíu, góc dưới lại lọt vào tay ai đó cầm cây bút. Chỉ là một khoảnh khắc chụp vội, vậy mà nhìn vào thấy bình yên hẳn.</p>
+            </div>
+          </article>
+          <div class="d-tail" aria-hidden="true"></div>
+        </div>
+        </div>
+      </section>
+
+      <!-- ===== Scene 3: a sphere of photos that spins on its own ===== -->
+      <section class="act ov orb" id="orb" data-pal="prism" data-bg="#efe9ff">
+        <div class="sc">
+          <div class="orb-view">
+            <div class="orb-glow" aria-hidden="true"></div>
+            <div class="orb-world">
+              <h2 class="orb-name" aria-label="Minh Thư"><span class="on">Minh Thư</span></h2>
+              <div class="orb-ball" aria-hidden="true">
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt=""></figure>
+                <figure class="orb-tile"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt=""></figure>
+              </div>
+            </div>
+          </div>
+          <p class="orb-hint">Kéo thử cho vòng ảnh xoay nha</p>
+        </div>
+      </section>
+
+      <!-- ===== Ending: a letter for Thư ===== -->
+      <section class="act ov end" id="end" data-pal="butter" data-bg="#fff6e6">
+        <div class="sc">
+        <div class="clouds" aria-hidden="true">
+          <i class="cl" style="--x:-10%;--y:8%;--s:1.5;--d:0"></i>
+          <i class="cl" style="--x:72%;--y:18%;--s:1.1;--d:1"></i>
+          <i class="cl" style="--x:-6%;--y:74%;--s:1.2;--d:2"></i>
+          <i class="cl" style="--x:74%;--y:80%;--s:1.4;--d:.5"></i>
+        </div>
+        <div class="l-stage">
+          <div class="l-pops" aria-hidden="true">
+            <figure class="l-pop"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r61sdJaj8jpYp_jrX5egVl_PA3Zfzv0lRWNM9BX2Tw&amp;s=10" alt=""></figure>
+            <figure class="l-pop"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTom3CmTskmojM0M9NMLxv_85wqr2c6RHt9vQZKIihYvg&amp;s=10" alt=""></figure>
+            <figure class="l-pop"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzinvGC7r4hTHHLYqDK29pSz16kVEY66gfmPLc7SFNfw&amp;s=10" alt=""></figure>
+            <figure class="l-pop"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU0LDAJIT0QZOlPc8srQdrX43wMo10m0M3xoLiDdS6w&amp;s=10" alt=""></figure>
+            <figure class="l-pop"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyKCDwzTPuMpWz1uxswihfhYKIdGXcxezP8UYofLicbA&amp;s=10" alt=""></figure>
+            <figure class="l-pop"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsjXz_kG_reg8AhTtKA6W-TtCrOwwvidWFRVxLRb0jg&amp;s=10" alt=""></figure>
+          </div>
+          <div class="env">
+            <div class="env-back"></div>
+            <div class="letter">
+              <p class="l-to">Gửi Thư,</p>
+              <p>Ngồi gom sáu tấm ảnh này lại, mới thấy mỗi lúc Thư lại có một nét đáng yêu khác hẳn. Lúc thì dịu dàng trong tà áo dài đỏ, lúc lại nheo mắt cười giữa đêm tuyết rơi, rồi có khi nháy mắt tinh nghịch ngay trong lớp học.</p>
+              <p>Tấm nào ngắm lại cũng khiến mình bất giác mỉm cười theo. Nhưng nếu chọn một bức để nhớ lâu nhất, chắc mình vẫn giữ dáng áo dài đỏ thật hiền ở trang đầu.</p>
+              <p>Mai này có thêm nhiều ảnh mới, nhớ gửi mình cất chung vào góc trời mây này nha.</p>
+              <p class="l-sign">Người làm trang này</p>
+            </div>
+            <div class="env-front"></div>
+            <div class="env-flap"></div>
+            <i class="env-seal" aria-hidden="true"></i>
+          </div>
+          <div class="l-foot">
+            <button class="again" type="button" data-go="#open">Xem lại từ đầu</button>
+            <small class="c-foot">Làm tặng Thư, cuối tháng 11 năm 2026.</small>
+          </div>
+        </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+  <script src="main.js?v=7"></script>
+</body>
+</html>

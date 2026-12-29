@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-29T16:53:47.365Z",
+        "reason": "agent-verified: full-bleed 100vh scroll-pinned wrapper (.diary); inner .d-intro and .d-page provide 4vw-8vw text padding"
+      }
+    ]
+  }
+}
